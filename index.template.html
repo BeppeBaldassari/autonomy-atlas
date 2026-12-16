@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A sourced global atlas of robotaxis, autonomous shuttles, and freight deployments.">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>Autonomy Atlas · Global AV deployment tracker</title>
+  <style>/* ATLAS_STYLES */</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#overview" aria-label="Autonomy Atlas overview">
+        <span class="brand-mark" data-icon="atlas"></span>
+        <span>Autonomy<span class="brand-secondary"> Atlas</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#overview" data-page="overview" aria-current="page">Overview</a>
+        <a href="#deployments" data-page="deployments">Deployments</a>
+        <a href="#updates" data-page="updates">Updates</a>
+        <a href="#operators" data-page="operators">Operators</a>
+        <a href="#methodology" data-page="methodology">Methodology</a>
+      </nav>
+      <a class="header-button button outline" href="#methodology"><span data-icon="layers"></span> Data sources</a>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section id="overview-page">
+      <section class="hero" aria-labelledby="main-title">
+        <div class="hero-content">
+          <div class="kicker"><span data-icon="globe"></span> GLOBAL AV TRACKER</div>
+          <h1 id="main-title">Autonomy Atlas<span>.</span></h1>
+          <p>Track real-world robotaxi, shuttle, and autonomous freight deployments around the world.</p>
+        </div>
+        <div class="snapshot"><span class="snapshot-dot"></span><div><strong>Directory review</strong><time id="snapshot-date"></time></div></div>
+      </section>
+
+      <section class="stats" id="stats" aria-label="Global tracking totals"></section>
+
+      <div class="overview-grid">
+        <section class="panel map-panel" aria-labelledby="map-title">
+          <header class="panel-heading">
+            <div class="panel-title"><span class="heading-icon" data-icon="map"></span><div><h2 id="map-title">Deployment map</h2><p>Explore where autonomous vehicles operate and test.</p></div></div>
+            <button type="button" class="subtle-button" id="reset-map"><span data-icon="reset"></span> Reset view</button>
+          </header>
+          <div class="map-filters" id="map-filters" aria-label="Map region"></div>
+          <div class="map-stage" id="map-stage" aria-label="Map of tracked markets">
+            <canvas id="world-map" aria-hidden="true"></canvas>
+            <div id="map-markers" class="map-markers"></div>
+            <div class="zoom-controls">
+              <button type="button" id="zoom-in" aria-label="Zoom in"><span data-icon="plus"></span></button>
+              <button type="button" id="zoom-out" aria-label="Zoom out"><span data-icon="minus"></span></button>
+            </div>
+            <span class="map-credit"><a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener">Natural Earth</a></span>
+          </div>
+          <div class="map-legend" id="map-legend"></div>
+        </section>
+
+        <aside class="panel coverage" aria-labelledby="coverage-title">
+          <header class="panel-heading">
+            <div class="panel-title"><span class="heading-icon" data-icon="bar"></span><div><h2 id="coverage-title">Regional coverage</h2><p>Tracked markets by region</p></div></div>
+          </header>
+          <div id="region-list" class="region-list"></div>
+          <div class="coverage-foot"><span data-icon="info"></span><p>One market can contain several operators and service types.</p></div>
+        </aside>
+      </div>
+      <section class="overview-updates" aria-labelledby="latest-heading">
+        <header class="section-heading">
+          <div><h2 id="latest-heading">Latest source updates</h2><p id="monitor-summary"></p></div>
+          <a class="button outline" href="#updates">All updates <span data-icon="chevronRight"></span></a>
+        </header>
+        <div class="panel updates-list" id="latest-updates"></div>
+      </section>
+    </section>
+
+    <section id="deployments-page" class="directory">
+      <header class="section-heading">
+        <div><h2 id="directory-title">Deployment directory</h2><p>Search markets and check rider access, supervision, and sources.</p></div>
+        <button type="button" class="button outline" id="export"><span data-icon="download"></span> Export CSV</button>
+      </header>
+      <div class="panel directory-panel">
+        <div class="toolbar">
+          <label class="search-field"><span data-icon="search"></span><input id="query" type="search" placeholder="Search city or operator…" aria-label="Search city or operator" autocomplete="off"></label>
+          <label class="select-field"><span class="sr-only">Region</span><select id="region"></select><span data-icon="chevronDown"></span></label>
+          <label class="select-field"><span class="sr-only">Vehicle type</span><select id="type"></select><span data-icon="chevronDown"></span></label>
+          <label class="select-field"><span class="sr-only">Deployment status</span><select id="status"></select><span data-icon="chevronDown"></span></label>
+          <button type="button" id="clear" class="subtle-button" hidden>Clear filters</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Autonomous vehicle deployments</caption>
+            <thead>
+              <tr><th scope="col" id="sort-city-head" aria-sort="ascending"><button id="sort-city" type="button">Market <span data-icon="sort"></span></button></th><th scope="col">Operator</th><th scope="col">Vehicle type</th><th scope="col">Deployment status</th><th scope="col">Source</th></tr>
+            </thead>
+            <tbody id="results"></tbody>
+          </table>
+        </div>
+        <div class="table-foot">
+          <span id="results-count" aria-live="polite"></span>
+          <div class="pagination"><button type="button" class="square-button" id="prev" aria-label="Previous page"><span data-icon="chevronLeft"></span></button><span id="page-count"></span><button type="button" class="square-button" id="next" aria-label="Next page"><span data-icon="chevronRight"></span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates-page" class="secondary-page" hidden>
+      <header class="section-heading"><div><h1>Source updates</h1><p id="monitor-status"></p></div></header>
+      <div class="updates-grid">
+        <section class="panel updates-panel" aria-label="Recent source updates">
+          <div class="toolbar updates-toolbar"><label class="select-field"><span class="sr-only">Update type</span><select id="update-category"></select><span data-icon="chevronDown"></span></label><span id="update-count" aria-live="polite"></span></div>
+          <div class="updates-list" id="all-updates"></div>
+        </section>
+        <aside class="updates-sidebar">
+          <section class="panel monitor-card"><h2>Monitored sources</h2><p>Checks run twice daily. The log preserves earlier results when a source is unavailable.</p><ul id="monitored-sources"></ul></section>
+          <section class="panel monitor-card" id="waymo-roster-card" hidden><h2>Waymo rider directory</h2><p>Waymo lists these markets as serving riders. Booking access can vary by market.</p><ul id="waymo-roster"></ul></section>
+        </aside>
+      </div>
+    </section>
+
+    <section id="operators-page" class="secondary-page" hidden>
+      <header class="section-heading"><div><h1>Operators</h1><p>Explore deployment records and the fleet figures their sources publish.</p></div></header>
+      <div class="operator-grid" id="operator-list"></div>
+      <header class="section-heading metrics-heading"><div><h2>Reported fleet figures</h2><p>Each figure keeps its own date, geography, and reporting definition.</p></div></header>
+      <div class="stats reported-metrics" id="reported-metrics"></div>
+    </section>
+
+    <section id="methodology-page" class="secondary-page" hidden>
+      <header class="section-heading"><div><h1>Methodology and sources</h1><p>A sourced snapshot of documented deployments, reviewed <span id="methodology-date"></span>.</p></div></header>
+      <div class="method-grid">
+        <article class="panel method-card"><h2>What counts as a deployment?</h2><p>A record represents a documented operator, market, and service program. A market can have separate records for a public service and a limited trial. We group services by the operator responsible for delivery and credit technology or booking partners in the record.</p><p>Coverage includes selected robotaxis, passenger shuttles, and autonomous commercial freight or pre-commercial freight deployments. Market dots represent approximate city locations. Freight routes are pinned to an origin market. Availability varies by service area, booking channel, and local rules.</p></article>
+        <article class="panel method-card"><h2>How evidence is handled</h2><p>Operator service pages, regulator records, and dated announcements support individual claims. Supporting reporting is identified by type. When a source only confirms a launch phase, the record describes that phase and leaves missing access or supervision details unconfirmed.</p><p>Fleet disclosures keep their original definitions, dates and geography. Registration totals describe vehicles reported to the regulator. Each figure is displayed independently. The directory combines curated records with changes drawn from Waymo’s public service directory. The date at the top is the last review of the curated records.</p></article>
+      </div>
+      <section class="panel method-card"><h2>Automatic updates</h2><p>The monitor checks public operator newsrooms, service listings, and the Robotaxi Tracker boundary archive twice a day. It publishes launch, testing, and coverage announcements with links to their sources. A boundary alert means the community archive added or changed a boundary file. Check the operator’s app for actual booking coverage.</p><p>Waymo market listings can update the directory automatically where the market location is known. Its published “serving riders” list does not specify booking eligibility in every city. Other announcement-based changes appear in the update log pending review of the directory record.</p></section>
+      <section class="panel method-card"><h2>Deployment status</h2><dl class="status-definitions" id="status-definitions"></dl></section>
+      <section class="panel method-card"><h2>Source library</h2><ul class="source-library" id="source-library"></ul></section>
+    </section>
+
+    <footer class="footer"><a class="brand" href="#overview"><span class="brand-mark" data-icon="atlas"></span> Autonomy Atlas</a><span>Independent AV deployment research</span><a href="#methodology">Methodology <span data-icon="external"></span></a></footer>
+  </main>
+
+  <dialog id="detail-dialog" aria-labelledby="detail-title">
+    <header class="dialog-header"><div><span class="dialog-subtitle" id="detail-subtitle"></span><h2 id="detail-title"></h2></div><form method="dialog"><button class="square-button" aria-label="Close details"><span data-icon="close"></span></button></form></header>
+    <div id="detail-body" class="dialog-body"></div>
+  </dialog>
+  <script>
+/* ATLAS_MAP */
+/* ATLAS_DATA */
+/* ATLAS_LIVE */
+/* ATLAS_APP */
+  </script>
+</body>
+</html>

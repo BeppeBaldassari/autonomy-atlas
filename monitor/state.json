@@ -1,0 +1,312 @@
+{
+  "checked": "2026-12-16T22:21:23+00:00",
+  "events": [
+    {
+      "category": "Testing, permit or plans",
+      "id": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/10/news-releases/lta_awards_contract_pilot_deployment_autonomous_buses.html",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "lta",
+      "title": "LTA Awards Contract for the Pilot Deployment of Autonomous Buses on Two Public Bus Services",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/10/news-releases/lta_awards_contract_pilot_deployment_autonomous_buses.html"
+    },
+    {
+      "category": "Testing, permit or plans",
+      "id": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/1/news-releases/request_for_proposals_for_the_pilot_deployment.html",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "lta",
+      "title": "Request for Proposals for the Pilot Deployment of Autonomous Buses for Public Bus Services",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/1/news-releases/request_for_proposals_for_the_pilot_deployment.html"
+    },
+    {
+      "category": "Launch or access announcement",
+      "id": "https://waymo.com/blog/shorts/49ers-partnership",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-12-16",
+      "source": "waymo-briefs",
+      "title": "Waymo · launch or access announcement",
+      "url": "https://waymo.com/blog/shorts/49ers-partnership/"
+    },
+    {
+      "category": "Testing, permit or plans",
+      "id": "https://pony.ai/news/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "pony",
+      "title": "Pony.ai Secures Regulatory Approval to Begin Robotaxi On-Road Testing in China's Changsha",
+      "url": "https://pony.ai/news/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha?lang=en"
+    },
+    {
+      "category": "Launch or access announcement",
+      "id": "https://motional.com/news/uber-and-motional-launch-robotaxi-service-las-vegas",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "motional",
+      "title": "Uber and Motional Launch Robotaxi Service in Las Vegas",
+      "url": "https://motional.com/news/uber-and-motional-launch-robotaxi-service-las-vegas"
+    },
+    {
+      "category": "Launch or access announcement",
+      "id": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "motional",
+      "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+      "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+    },
+    {
+      "category": "Launch or access announcement",
+      "id": "https://motional.com/news/motional-robotaxis-now-available-uber-las-vegas",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "motional",
+      "title": "Motional Robotaxis Now Available on Uber in Las Vegas",
+      "url": "https://motional.com/news/motional-robotaxis-now-available-uber-las-vegas"
+    },
+    {
+      "category": "Testing, permit or plans",
+      "id": "https://blog.pony.ai/pony-ai-and-verne-kick-off-fully-driverless-robotaxi-test-rides-in-zagreb",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "pony",
+      "title": "Pony.ai and Verne Kick Off Fully Driverless Robotaxi Test Rides in Zagreb",
+      "url": "https://blog.pony.ai/pony-ai-and-verne-kick-off-fully-driverless-robotaxi-test-rides-in-zagreb/"
+    },
+    {
+      "category": "Launch or access announcement",
+      "id": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": null,
+      "source": "pony",
+      "title": "Pony.ai and Toyota Launch Fully Driverless Commercial Services with Gen-7 bZ4X Robotaxi",
+      "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/"
+    },
+    {
+      "category": "Launch or access announcement",
+      "id": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-12-14",
+      "source": "kodiak",
+      "title": "December 14, 2026 Kodiak AI Launches Daily Commercial, Driverless Highway Service Company",
+      "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea"
+    },
+    {
+      "category": "Coverage announcement",
+      "id": "https://waymo.com/blog/shorts/holidays-expansion-26",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-12-08",
+      "source": "waymo-briefs",
+      "title": "Waymo · coverage announcement",
+      "url": "https://waymo.com/blog/shorts/holidays-expansion-26/"
+    },
+    {
+      "category": "Coverage announcement",
+      "id": "https://zoox.com/journal/zoox-robotaxi-in-san-francisco",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-12-01",
+      "source": "zoox",
+      "title": "Zoox is expanding its service in San Francisco",
+      "url": "https://zoox.com/journal/zoox-robotaxi-in-san-francisco"
+    },
+    {
+      "category": "Service status announcement",
+      "id": "https://waymo.com/blog/shorts/sfbasevereweather",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-11-22",
+      "source": "waymo-briefs",
+      "title": "Waymo · service status announcement",
+      "url": "https://waymo.com/blog/shorts/sfbasevereweather/"
+    },
+    {
+      "category": "Coverage announcement",
+      "id": "https://zoox.com/journal/las-vegas",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-11-11",
+      "source": "zoox",
+      "title": "Zoox is live in Las Vegas!",
+      "url": "https://zoox.com/journal/las-vegas"
+    },
+    {
+      "category": "Coverage announcement",
+      "id": "https://waymo.com/blog/shorts/more-places",
+      "observed": "2026-12-16T22:21:23+00:00",
+      "published": "2026-10-27",
+      "source": "waymo-briefs",
+      "title": "Waymo · coverage announcement",
+      "url": "https://waymo.com/blog/shorts/more-places/"
+    }
+  ],
+  "snapshots": {
+    "boundaries": {
+      "areas/tesla/austin/boundary.geojson": "cecce00c37b89e4013abfaf4ae6526813d923664",
+      "areas/tesla/bay_area/boundary.geojson": "453c25ccf8f9f5cec009412d3cc480fd876351e3",
+      "areas/tesla/dallas/boundary.geojson": "10b118c61df990d52db5040bed1057721479cac2",
+      "areas/tesla/houston/boundary.geojson": "f3d64d4e4a7dcd030663872e9176e5635fbed1bd",
+      "areas/tesla/miami/boundary.geojson": "e3b0ea5e400f02b6dda0dcd7a5c5620cfb2329e9",
+      "areas/tesla/orlando/boundary.geojson": "e2f7138fdb18c5aca892a1bf25257cff7711daee",
+      "areas/tesla/tampa/boundary.geojson": "34f3ab0a3b8b2f1230544d9df7cd1cba41bbc08b",
+      "areas/waymo/atlanta/boundary.geojson": "56df30d99f84abf145a8fd25be3717bedd6d468b",
+      "areas/waymo/austin-waymo/boundary.geojson": "bc8faeabe93565e0df9261f1de060a46bd38abe8",
+      "areas/waymo/bay-area-waymo/boundary.geojson": "d420933cc90a4c6b1c958038fa8be249823b446d",
+      "areas/waymo/dallas/boundary.geojson": "03272fc9eac528c484ed5dcba8e8791e12cfcb30",
+      "areas/waymo/denver/boundary.geojson": "5f90289f7aa1b47ece2164827a00b2e65d06284f",
+      "areas/waymo/houston/boundary.geojson": "fe552821184bd68d74aafab5c31e82b25191d63a",
+      "areas/waymo/los-angeles/boundary.geojson": "5bda8283788673146a2f963075d71ef5f65afaad",
+      "areas/waymo/miami/boundary.geojson": "dc024c8a733cadda67472a367814b8dfbface13e",
+      "areas/waymo/nashville/boundary.geojson": "3005186dfe501cef325c3851451f8977fbe3dcdf",
+      "areas/waymo/orlando/boundary.geojson": "b4c970bfc49e958b8a530872b158d3fe6e7187ed",
+      "areas/waymo/phoenix/boundary.geojson": "12878e010d627db4925dfe054d14a0f90179e843",
+      "areas/waymo/san-antonio/boundary.geojson": "3f42946a79510a7fb214a3d16496db73d458b5ae",
+      "areas/waymo/san-diego/boundary.geojson": "3f34e02d2aec4630114c1f5dda81433ab7c9f466",
+      "areas/waymo/tampa/boundary.geojson": "26c502ac1ed940a5933e16e57d154728989a977e",
+      "areas/zoox/bay-area-zoox/boundary.geojson": "6870745cd442438d034318de4fe1d2bd44b0f707",
+      "areas/zoox/las-vegas-zoox/boundary.geojson": "eff06bb180f943215ac23b1be3f480a7a5c416ab"
+    },
+    "boundaries-current": {
+      "areas/tesla/austin/boundary.geojson": "cecce00c37b89e4013abfaf4ae6526813d923664",
+      "areas/tesla/bay_area/boundary.geojson": "453c25ccf8f9f5cec009412d3cc480fd876351e3",
+      "areas/tesla/dallas/boundary.geojson": "10b118c61df990d52db5040bed1057721479cac2",
+      "areas/tesla/houston/boundary.geojson": "f3d64d4e4a7dcd030663872e9176e5635fbed1bd",
+      "areas/tesla/miami/boundary.geojson": "e3b0ea5e400f02b6dda0dcd7a5c5620cfb2329e9",
+      "areas/tesla/orlando/boundary.geojson": "e2f7138fdb18c5aca892a1bf25257cff7711daee",
+      "areas/tesla/tampa/boundary.geojson": "34f3ab0a3b8b2f1230544d9df7cd1cba41bbc08b",
+      "areas/waymo/atlanta/boundary.geojson": "56df30d99f84abf145a8fd25be3717bedd6d468b",
+      "areas/waymo/austin-waymo/boundary.geojson": "bc8faeabe93565e0df9261f1de060a46bd38abe8",
+      "areas/waymo/bay-area-waymo/boundary.geojson": "d420933cc90a4c6b1c958038fa8be249823b446d",
+      "areas/waymo/dallas/boundary.geojson": "03272fc9eac528c484ed5dcba8e8791e12cfcb30",
+      "areas/waymo/denver/boundary.geojson": "5f90289f7aa1b47ece2164827a00b2e65d06284f",
+      "areas/waymo/houston/boundary.geojson": "fe552821184bd68d74aafab5c31e82b25191d63a",
+      "areas/waymo/los-angeles/boundary.geojson": "5bda8283788673146a2f963075d71ef5f65afaad",
+      "areas/waymo/miami/boundary.geojson": "dc024c8a733cadda67472a367814b8dfbface13e",
+      "areas/waymo/nashville/boundary.geojson": "3005186dfe501cef325c3851451f8977fbe3dcdf",
+      "areas/waymo/orlando/boundary.geojson": "b4c970bfc49e958b8a530872b158d3fe6e7187ed",
+      "areas/waymo/phoenix/boundary.geojson": "12878e010d627db4925dfe054d14a0f90179e843",
+      "areas/waymo/san-antonio/boundary.geojson": "3f42946a79510a7fb214a3d16496db73d458b5ae",
+      "areas/waymo/san-diego/boundary.geojson": "3f34e02d2aec4630114c1f5dda81433ab7c9f466",
+      "areas/waymo/tampa/boundary.geojson": "26c502ac1ed940a5933e16e57d154728989a977e",
+      "areas/zoox/bay-area-zoox/boundary.geojson": "6870745cd442438d034318de4fe1d2bd44b0f707",
+      "areas/zoox/las-vegas-zoox/boundary.geojson": "eff06bb180f943215ac23b1be3f480a7a5c416ab"
+    },
+    "waymo-cities": {
+      "atlanta-ga": "Atlanta, GA",
+      "austin-tx": "Austin, TX",
+      "dallas-tx": "Dallas, TX",
+      "denver-co": "Denver, CO",
+      "houston-tx": "Houston, TX",
+      "las-vegas-nv": "Las Vegas, NV",
+      "los-angeles-ca": "Los Angeles, CA",
+      "miami-fl": "Miami, FL",
+      "nashville-tn": "Nashville, TN",
+      "orlando-fl": "Orlando, FL",
+      "phoenix-az": "Phoenix, AZ",
+      "san-antonio-tx": "San Antonio, TX",
+      "san-diego-ca": "San Diego, CA",
+      "san-francisco-bay-area-ca": "San Francisco Bay Area, CA",
+      "tampa-fl": "Tampa, FL"
+    },
+    "waymo-cities-current": {
+      "atlanta-ga": "Atlanta, GA",
+      "austin-tx": "Austin, TX",
+      "dallas-tx": "Dallas, TX",
+      "denver-co": "Denver, CO",
+      "houston-tx": "Houston, TX",
+      "las-vegas-nv": "Las Vegas, NV",
+      "los-angeles-ca": "Los Angeles, CA",
+      "miami-fl": "Miami, FL",
+      "nashville-tn": "Nashville, TN",
+      "orlando-fl": "Orlando, FL",
+      "phoenix-az": "Phoenix, AZ",
+      "san-antonio-tx": "San Antonio, TX",
+      "san-diego-ca": "San Diego, CA",
+      "san-francisco-bay-area-ca": "San Francisco Bay Area, CA",
+      "tampa-fl": "Tampa, FL"
+    }
+  },
+  "sources": {
+    "aurora": {
+      "label": "Aurora press releases",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://ir.aurora.tech/news-events/press-releases/rss"
+    },
+    "boundaries": {
+      "label": "Robotaxi Tracker boundary archive",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://github.com/Robotaxi-Tracker/robotaxi-service-areas"
+    },
+    "dubai-rta": {
+      "label": "Dubai RTA newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news"
+    },
+    "kodiak": {
+      "label": "Kodiak newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://kodiak.ai/news"
+    },
+    "lta": {
+      "label": "Singapore LTA newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom.html"
+    },
+    "moia": {
+      "label": "MOIA newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://www.moia.io/en/news"
+    },
+    "motional": {
+      "label": "Motional newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://motional.com/news"
+    },
+    "pony": {
+      "label": "Pony.ai newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://pony.ai/news?lang=en"
+    },
+    "verne": {
+      "label": "Verne newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://www.letsverne.com/news"
+    },
+    "waymo-briefs": {
+      "label": "Waymo service bulletins",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://waymo.com/blog/"
+    },
+    "waymo-cities": {
+      "label": "Waymo service directory",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://waymo.com/rides/"
+    },
+    "waymo-news": {
+      "label": "Waymo newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://waymo.com/blog/rss.xml"
+    },
+    "weride": {
+      "label": "WeRide news releases",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://ir.weride.ai/news-events/news-releases"
+    },
+    "zoox": {
+      "label": "Zoox newsroom",
+      "state": "ok",
+      "success": "2026-12-16T22:21:23+00:00",
+      "url": "https://zoox.com/journal"
+    }
+  }
+}
