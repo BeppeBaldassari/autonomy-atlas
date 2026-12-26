@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T23:04:44+00:00",
+  "checked": "2026-12-26T13:29:14+00:00",
   "events": [
     {
       "category": "Coverage announcement",
@@ -245,85 +245,85 @@
     "aurora": {
       "label": "Aurora press releases",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://ir.aurora.tech/news-events/press-releases/rss"
     },
     "boundaries": {
       "label": "Robotaxi Tracker boundary archive",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://github.com/Robotaxi-Tracker/robotaxi-service-areas"
     },
     "dubai-rta": {
       "label": "Dubai RTA newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news"
     },
     "kodiak": {
       "label": "Kodiak newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://kodiak.ai/news"
     },
     "lta": {
       "label": "Singapore LTA newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom.html"
     },
     "moia": {
       "label": "MOIA newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://www.moia.io/en/news"
     },
     "motional": {
       "label": "Motional newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://motional.com/news"
     },
     "pony": {
       "label": "Pony.ai newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://pony.ai/news?lang=en"
     },
     "verne": {
       "label": "Verne newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://www.letsverne.com/news"
     },
     "waymo-briefs": {
       "label": "Waymo service bulletins",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://waymo.com/blog/"
     },
     "waymo-cities": {
       "label": "Waymo service directory",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://waymo.com/rides/"
     },
     "waymo-news": {
       "label": "Waymo newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://waymo.com/blog/rss.xml"
     },
     "weride": {
       "label": "WeRide news releases",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://ir.weride.ai/news-events/news-releases"
     },
     "zoox": {
       "label": "Zoox newsroom",
       "state": "ok",
-      "success": "2026-12-25T23:04:44+00:00",
+      "success": "2026-12-26T13:29:14+00:00",
       "url": "https://zoox.com/journal"
     }
   }
